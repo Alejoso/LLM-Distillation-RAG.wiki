@@ -146,6 +146,11 @@ Proceso de medición y análisis del desempeño técnico de un modelo, incluyend
 
 ### 3.2 Backlog del producto
 
+El backlog del producto se encuentra en la sección Project del Repositorio.
+
+Enlace al backlog:  
+https://github.com/users/Alejoso/projects/6/views/1
+
 ### 3.3 Planeación del Sprint 1
 
 ## 4. Diseño de la Arquitectura
