@@ -17,6 +17,21 @@ Ambos enfoques serán evaluados utilizando métricas objetivas y cuantificables,
 
 ### 1.2 Personas y roles del proyecto
 
+<head></head>
+Nombre | Correo | Foto | Rol
+-- | -- | -- | --
+Alejandro Tirado | atirador1@eafit.edu.co | --- | Arquitecto RAG
+Simon Garcia | ssgarciav@eafit.edu.co | --- | Ingeniero de entrenamiento de modelos
+Juan Trujillo | jetrujillm@eafit.edu.co | --- | Responsable de datos y síntesis
+Andrés Pérez | aperezq@eafit.edu.co | --- | Especialista en evaluación del desempeño
+
+| **Nombre**       | **Correo**                                                | **Foto** | **Rol**                                  |
+| ---------------- | --------------------------------------------------------- | -------- | ---------------------------------------- |
+| Alejandro Tirado | [[atirador1@eafit.edu.co](mailto:atirador1@eafit.edu.co)](mailto:atirador1@eafit.edu.co)   | ---      | Arquitecto RAG                           |
+| Simon Garcia     | [[ssgarciav@eafit.edu.co](mailto:ssgarciav@eafit.edu.co)](mailto:ssgarciav@eafit.edu.co)   | ---      | Ingeniero de entrenamiento de modelos    |
+| Juan Trujillo    | [[jetrujillm@eafit.edu.co](mailto:jetrujillm@eafit.edu.co)](mailto:jetrujillm@eafit.edu.co) | ---      | Responsable de datos y síntesis          |
+| Andrés Pérez     | [[aperezq@eafit.edu.co](mailto:aperezq@eafit.edu.co)](mailto:aperezq@eafit.edu.co)       | ---      | Especialista en evaluación del desempeño |
+
 ### 1.3 Público objetivo y contexto
 
 El sistema a desarrollar está orientado principalmente a investigadores de la empresa Provectus, quienes actúan como cliente del proyecto. Estos usuarios cuentan con formación técnica en áreas relacionadas con ciencia de datos, aprendizaje automático y modelos de lenguaje, y están interesados en analizar y comparar el desempeño de diferentes técnicas de destilación de LLMs.
@@ -28,6 +43,28 @@ En cuanto al contexto tecnológico, el sistema se ejecutará en un entorno compu
 Adicionalmente, el sistema podrá interactuar con servicios externos para la gestión de datos, almacenamiento de resultados y recuperación de información en el caso del enfoque basado en RAG.
 
 ### 1.4 Descripción del proceso de interacción
+
+El usuario interactúa con una plataforma web diseñada para comparar dos condiciones experimentales asociadas al proceso de destilación: A (Destilación tradicional) y B (Destilación con uso de RAG en el LLM Profesor).
+Al ingresar, el usuario visualiza una barra de navegación con cuatro secciones: Home, News, PlayGround y Dashboard. Desde esta barra, el usuario podrá desplazarse libremente entre las vistas del sistema.
+
+En Home, el usuario observa una presentación general del proyecto y su propósito: comparar modelos destilados “con” y “sin” RAG (Retrieval-Augmented Generation). El usuario presiona el botón Explore para continuar a la siguiente sección de News.
+
+En News, el usuario encuentra una vista informativa con tarjetas que describen componentes del estudio (por ejemplo: definición del alcance, diseño del pipeline de destilación y selección de modelos). A la izquierda, el usuario puede filtrar o explorar por categorías.
+
+En PlayGround, el usuario realiza pruebas de forma interactiva mediante una dinámica de “pregunta de prueba”:
+1. El usuario escribe una pregunta de evaluación.
+2. El usuario presiona el botón Throw it para enviar la consulta.
+3. El sistema procesa la misma pregunta bajo las dos condiciones:
+   A: respuesta generada por el flujo/modelo destilado tradicionalmente.
+   B: respuesta generada por el flujo/modelo asociado a la destilación usando RAG en el LLM Profesor.
+4. El sistema muestra ambas respuestas en paralelo para facilitar la comparación visual.
+5. Al finalizar, el usuario presiona Analyze results para ver una comparativa de ambas respuestas.
+En esta etapa, la interacción es deliberadamente simétrica: el usuario envía una sola pregunta y el sistema garantiza que ambas condiciones respondan sobre el mismo input para preservar la comparabilidad.
+
+En Dashboard, el usuario consulta resultados agregados y métricas comparativas entre A y B. El usuario puede seleccionar el tipo de métrica que desea observar (por ejemplo: Throughput, Average Latency, Semantic Similarity Score, Hallucination Rate). Al elegir una métrica, el sistema actualiza el panel principal mostrando dos tarjetas comparables:
+A (Destilación tradicional)
+B (Destilación con RAG en el LLM Profesor)
+En cada tarjeta, el sistema presenta el valor correspondiente a la métrica seleccionada, permitiendo contrastar desempeño de manera directa.
 
 ### 1.5 Glosario de términos
 
@@ -137,6 +174,30 @@ Proceso de medición y análisis del desempeño técnico de un modelo, incluyend
 ## 2. Determinación de Necesidades
 
 ### 2.1 Requisitos funcionales
+
+<head></head>
+ID | Requisito
+-- | --
+RF-01 | El equipo DEBE delimitar explícitamente el alcance del estudio comparativo entre destilación baseline y destilación basada en teacher con RAG.
+RF-02 | El equipo DEBE definir criterios de éxito cuantificables y umbrales mínimos de mejora para determinar superioridad entre enfoques.
+RF-03 | El equipo DEBERÍA mapear y documentar técnicas de destilación aplicables al caso de estudio para justificar las decisiones metodológicas.
+RF-04 | El equipo DEBERÍA mapear y documentar enfoques de RAG y variantes (retrieval, reranking y chunking) relevantes para el caso.
+RF-05 | El equipo DEBERÍA revisar y seleccionar métodos estadísticos usados en comparativos de modelos y documentar su justificación.
+RF-06 | El equipo DEBE seleccionar/obtener el dataset del estudio y definir el esquema de partición (train/val/test). El sistema DEBE aplicar dicha partición de forma consistente en entrenamiento y evaluación.
+RF-07 | El sistema DEBE implementar un pipeline de destilación predeterminado (sin recuperación externa de información) para entrenar un modelo student a partir de un teacher.
+RF-08 | El equipo DEBE definir el formato de supervisión (logits, respuestas o cadenas cortas). El sistema DEBE permitir configurarlo y utilizarlo durante la destilación.
+RF-09 | El sistema DEBE entrenar el modelo student baseline y DEBE generar y almacenar checkpoints del entrenamiento según una política definida.
+RF-10 | El equipo DEBE definir el diseño de la arquitectura teacher con RAG. El sistema DEBE implementar dicha arquitectura para generar supervisión basada en contexto recuperado.
+RF-11 | El equipo DEBE definir la estrategia de chunking y embeddings. El sistema DEBE implementarla para indexación y recuperación del corpus.
+RF-12 | El equipo DEBE definir la estrategia de prompting del teacher con contexto recuperado. El sistema DEBE aplicarla al generar respuestas y/o supervisión del teacher.
+RF-13 | El sistema DEBE implementar la destilación del modelo student a partir del teacher con RAG, utilizando como supervisión las salidas generadas bajo el esquema de recuperación y prompting definidos.
+RF-14 | El equipo DEBE definir una rúbrica de evaluación humana (criterios, escala y guía de uso) para calificar respuestas de los modelos.
+RF-15 | El sistema DEBERÍA implementar evaluación mediante LLM-as-a-judge e incluir controles para reducir sesgos y mejorar consistencia de calificación.
+RF-16 | El sistema DEBE implementar evaluación automática mediante métricas específicas de la tarea y calcular resultados por modelo, por conjunto y de forma agregada.
+RF-17 | El usuario DEBE poder ingresar prompts y el sistema DEBE mostrar las respuestas de baseline y teacher+RAG en comparación lado a lado.
+RF-18 | El sistema DEBERÍA mostrar un panel de resultados globales del estudio, incluyendo métricas agregadas y comparaciones entre enfoques.
+RF-19 | El usuario DEBERÍA poder seleccionar un prompt y el sistema DEBERÍA mostrar las métricas y resultados asociados a ese prompt para ambos enfoques.
+RF-20 | El usuario PUEDE exportar resultados y el sistema PUEDE generar exportaciones en formatos CSV, JSON y PDF.
 
 ### 2.2 Análisis de la competencia
 
