@@ -216,6 +216,11 @@ https://github.com/users/Alejoso/projects/6/views/1
 
 ### 3.3 Planeación del Sprint 1
 
+El sprint planning se encuentra en la sección Project del Repositorio.
+
+Enlace al backlog:  
+https://github.com/users/Alejoso/projects/6/views/1
+
 ## 4. Diseño de la Arquitectura
 
 ### 4.1 Alcance del MVP
