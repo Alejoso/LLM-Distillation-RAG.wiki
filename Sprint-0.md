@@ -203,6 +203,8 @@ En un primer momento, se encontraron 3 artículos relacionados con el tema de in
 
 ### 3.1 Story Mapping
 
+[Story Mapping P2.pdf](https://github.com/user-attachments/files/25142178/Story.Mapping.P2.pdf)
+
 ### 3.2 Backlog del producto
 
 El backlog del producto se encuentra en la sección Project del Repositorio.
