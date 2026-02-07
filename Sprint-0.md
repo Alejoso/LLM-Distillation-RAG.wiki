@@ -36,7 +36,7 @@ Adicionalmente, el sistema podrá interactuar con servicios externos para la ges
 
 ### 1.4 Descripción del proceso de interacción
 
-El usuario interactúa con una plataforma web diseñada para comparar dos condiciones experimentales asociadas al proceso de destilación: A (Destilación tradicional) y B (Destilación con uso de RAG en el LLM Profesor).
+El Investigador de Provectus, o Usuario casual, interactúa con una plataforma web diseñada para comparar dos condiciones experimentales asociadas al proceso de destilación: A (Destilación tradicional) y B (Destilación con uso de RAG en el LLM Profesor).
 Al ingresar, el usuario visualiza una barra de navegación con cuatro secciones: Home, News, PlayGround y Dashboard. Desde esta barra, el usuario podrá desplazarse libremente entre las vistas del sistema.
 
 En Home, el usuario observa una presentación general del proyecto y su propósito: comparar modelos destilados “con” y “sin” RAG (Retrieval-Augmented Generation). El usuario presiona el botón Explore para continuar a la siguiente sección de News.
@@ -53,7 +53,7 @@ En PlayGround, el usuario realiza pruebas de forma interactiva mediante una din�
 5. Al finalizar, el usuario presiona Analyze results para ver una comparativa de ambas respuestas.
 En esta etapa, la interacción es deliberadamente simétrica: el usuario envía una sola pregunta y el sistema garantiza que ambas condiciones respondan sobre el mismo input para preservar la comparabilidad.
 
-En Dashboard, el usuario consulta resultados agregados y métricas comparativas entre A y B. El usuario puede seleccionar el tipo de métrica que desea observar (por ejemplo: Throughput, Average Latency, Semantic Similarity Score, Hallucination Rate). Al elegir una métrica, el sistema actualiza el panel principal mostrando dos tarjetas comparables:
+En Dashboard, el usuario consulta resultados agregados y métricas comparativas entre A y B. El usuario puede seleccionar el tipo de métrica que desea observar. Al elegir una métrica, el sistema actualiza el panel principal mostrando dos tarjetas comparables:
 A (Destilación tradicional)
 B (Destilación con RAG en el LLM Profesor)
 En cada tarjeta, el sistema presenta el valor correspondiente a la métrica seleccionada, permitiendo contrastar desempeño de manera directa.
