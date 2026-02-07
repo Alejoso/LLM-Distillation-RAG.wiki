@@ -10,9 +10,6 @@ En este espacio se documentan todos los entregables de cada sprint, las decision
 <details>
 <summary>Sprint 0 – Definición del Producto</summary>
 
-En este sprint se realiza la definición del producto.  
-No se esperan avances a nivel de desarrollo.
-
 1. Generalidades del Proyecto
 - Descripción del problema y su solución software  
 - Personas y roles del proyecto  
