@@ -177,18 +177,18 @@ Proceso de medición y análisis del desempeño técnico de un modelo, incluyend
 | RF-06 | El equipo **DEBE** seleccionar/obtener el dataset del estudio y definir el esquema de partición (train/val/test). |
 | RF-07 | El sistema **DEBE** implementar un pipeline de destilación predeterminado (sin recuperación externa de información) para entrenar un modelo student a partir de un teacher. |
 | RF-08 | El equipo **DEBE** definir el formato de supervisión (logits, respuestas o cadenas cortas). |
-| RF-09 | El sistema **DEBE** entrenar el modelo student baseline y **DEBE** generar y almacenar checkpoints del entrenamiento según una política definida. |
-| RF-10 | El equipo **DEBE** definir el diseño de la arquitectura teacher con RAG. El sistema **DEBE** implementar dicha arquitectura para generar supervisión basada en contexto recuperado. |
-| RF-11 | El equipo **DEBE** definir la estrategia de chunking y embeddings. El sistema **DEBE** implementarla para indexación y recuperación del corpus. |
-| RF-12 | El equipo **DEBE** definir la estrategia de prompting del teacher con contexto recuperado. El sistema **DEBE** aplicarla al generar respuestas y/o supervisión del teacher. |
+| RF-09 | El sistema **DEBE** entrenar el modelo student baseline. |
+| RF-10 | El equipo **DEBE** definir el diseño de la arquitectura teacher con RAG. |
+| RF-11 | El equipo **DEBE** definir la estrategia de chunking y embeddings. |
+| RF-12 | El equipo **DEBE** definir la estrategia de prompting del teacher con contexto recuperado. |
 | RF-13 | El sistema **DEBE** implementar la destilación del modelo student a partir del teacher con RAG, utilizando como supervisión las salidas generadas bajo el esquema de recuperación y prompting definidos. |
 | RF-14 | El equipo **DEBE** definir una rúbrica de evaluación humana (criterios, escala y guía de uso) para calificar respuestas de los modelos. |
-| RF-15 | El sistema **DEBERÍA** implementar evaluación mediante LLM-as-a-judge e incluir controles para reducir sesgos y mejorar consistencia de calificación. |
-| RF-16 | El sistema **DEBE** implementar evaluación automática mediante métricas específicas de la tarea y calcular resultados por modelo, por conjunto y de forma agregada. |
-| RF-17 | El usuario **DEBE** poder ingresar prompts y el sistema **DEBE** mostrar las respuestas de baseline y teacher+RAG en comparación lado a lado. |
+| RF-15 | El sistema **DEBERÍA** implementar evaluación mediante LLM-as-a-judge para mejorar la consistencia de calificación. |
+| RF-16 | El sistema **DEBE** implementar evaluación automática mediante métricas específicas de la tarea. |
+| RF-17 | El sistema **DEBE** mostrar las respuestas de baseline y teacher+RAG en comparación lado a lado, para que el usuario pueda interactuar con los LLM estudiantes. |
 | RF-18 | El sistema **DEBERÍA** mostrar un panel de resultados globales del estudio, incluyendo métricas agregadas y comparaciones entre enfoques. |
-| RF-19 | El usuario **DEBERÍA** poder seleccionar un prompt y el sistema **DEBERÍA** mostrar las métricas y resultados asociados a ese prompt para ambos enfoques. |
-| RF-20 | El usuario **PUEDE** exportar resultados y el sistema **PUEDE** generar exportaciones en formatos CSV, JSON y PDF. |
+| RF-19 | El sistema **DEBERÍA** mostrar las métricas y resultados asociados prompt para ambos enfoques. |
+| RF-20 | El usuario **PUEDE** exportar resultados en formatos CSV, JSON y PDF. |
 
 ### 2.2 Análisis de la competencia
 
