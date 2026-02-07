@@ -30,7 +30,9 @@ El sistema a desarrollar está orientado principalmente a investigadores de la e
 
 Los investigadores interactuarán con el sistema con el fin de observar los diferentes escenarios de destilación y analizar los resultados obtenidos. Se espera que los usuarios tengan conocimientos previos sobre modelos de lenguaje, metodologías experimentales y análisis de resultados, por lo que el sistema prioriza la claridad en la presentación de métricas y resultados.
 
-En cuanto al contexto tecnológico, el sistema se ejecutará en un entorno computacional que permita el entrenamiento y evaluación de modelos de lenguaje. Esto incluye infraestructura de software compuesta por sistemas operativos basados en Linux, bibliotecas especializadas en aprendizaje automático y procesamiento de lenguaje natural. A nivel de hardware, el sistema interactuará con equipos de cómputo de alto rendimiento, preferiblemente con acceso a unidades de procesamiento gráfico (GPU), necesarias para la ejecución eficiente de los procesos de destilación y evaluación.
+En cuanto al contexto tecnológico, el proceso de destilación de ambos LLMs estudiantes se ejecutará en un entorno computacional de alto rendimiento (por ejemplo, Apolo), aprovechando su capacidad de cómputo acelerado mediante GPUs NVIDIA H100. Esto permite reducir significativamente los tiempos de entrenamiento y hacer viable la iteración experimental (ajuste de hiperparámetros, generación de supervisión y reentrenamientos), mejorando la eficiencia del pipeline y garantizando que ambos enfoques se evalúen bajo condiciones controladas y comparables.
+
+Por otro lado, la aplicación podrá ejecutarse en Linux y Windows, priorizando portabilidad y facilidad de acceso para el equipo y los investigadores. Dado que en la fase de uso interactivo la App consumirá principalmente los modelos estudiantes (más ligeros que el teacher), se busca que incluso equipos con recursos moderados puedan correr las pruebas y comparar resultados entre ambos procesos de destilación, sin depender de infraestructura HPC para cada ejecución.
 
 Adicionalmente, el sistema podrá interactuar con servicios externos para la gestión de datos, almacenamiento de resultados y recuperación de información en el caso del enfoque basado en RAG.
 
@@ -267,6 +269,8 @@ Adicionalmente, se presenta la entidad **Documento**, la cual corresponde a la a
 **App**: Interfaz (GUI) donde el usuario ingresa prompts y compara, lado a lado, las respuestas del estudiante A y del estudiante B. Además, presenta métricas asociadas al desempeño para apoyar el análisis comparativo del estudio.
 
 ### 4.5 Diagrama de componentes del sistema
+
+El diseño propuesto responde a la naturaleza experimental de la aplicación: más que un sistema orientado a producción, se busca una plataforma que permita comparar de forma controlada dos condiciones de destilación y sostener conclusiones defendibles. Por eso el LLM maestro se ubica como generador de supervisión y motor de entrenamiento, mientras que los LLM estudiante A y B quedan como artefactos finales que consumirá la App. Esta separación de responsabilidades favorece la validez interna del experimento (mismas preguntas y misma interfaz, pero distinto proceso de destilación), y reduce el riesgo de mezclar variables al mantener el cambio principal en el mecanismo de generación del teacher (con o sin apoyo del RAG) en lugar de alterar también el flujo de inferencia.
 
 ![WhatsApp Image 2026-02-06 at 10 26 32 PM](https://github.com/user-attachments/assets/e10d44b3-8ed3-401d-b6f8-5f8baf2abd15)
 
