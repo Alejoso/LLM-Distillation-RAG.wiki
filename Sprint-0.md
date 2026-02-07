@@ -221,8 +221,6 @@ Los resultados serán analizados a partir de un conjunto de criterios de evaluac
 
 ### 4.3 Modelado del dominio
 
-## Modelado del dominio
-
 Dado que el presente proyecto tiene un carácter investigativo y teórico, no cuenta con un componente significativo asociado al dominio del negocio. No obstante, uno de los elementos centrales del desarrollo es la implementación de un esquema de *Retrieval-Augmented Generation* (RAG) para uno de los modelos de lenguaje maestros.
 
 En este contexto, y considerando que dicha arquitectura se apoya en una base de datos vectorial para realizar una recuperación eficiente y precisa de la información utilizada durante la generación de respuestas, se presenta a continuación el diagrama entidad–relación correspondiente a esta base de datos:
@@ -243,6 +241,10 @@ Adicionalmente, se presenta la entidad **Documento**, la cual corresponde a la a
 ## 5. Diseño de Interfaces
 
 ### 5.1 Prototipo
+
+Dentro de la concepción del proyecto, se tienen ciertas metricas preliminares pactadas con el cliente (Aún no fijas). Es por este motivo, que dentro del prototipo en la sección dashboard están representadas como rectangulos blancos ya que todo dependerá de como se vaya desarrollando el proyecto y naturalmente al común acuerdo llegado entre el equipo de desarrollo (estudiantes) y el cliente sobre las metricas y graficos a usar. A continuación el link para la visualización del prototipo:
+
+[Link de visualización Prototipo](https://www.figma.com/proto/UAQafADniVv5zuOM9HQTR0/LLM-Distillation-vs-RAG?node-id=30-140&p=f&t=F4vihaGeNA1p2txO-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A3)
 
 ### 5.2 Prueba de prototipo
 
