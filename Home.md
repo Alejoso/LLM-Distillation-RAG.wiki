@@ -10,41 +10,57 @@ En este espacio se documentan todos los entregables de cada sprint, las decision
 <details>
 <summary>Sprint 0 – Definición del Producto</summary>
 
-1. Generalidades del Proyecto
-- Descripción del problema y su solución software  
-- Personas y roles del proyecto  
-- Público objetivo y contexto  
-- Descripción del proceso de interacción  
-- Glosario de términos  
+# 1. Generalidades del Proyecto
 
-2. Determinación de Necesidades
-- Requisitos funcionales  
-- Análisis de la competencia  
+## 1.1 Descripción del problema y su solución software
 
-3. User Story Mapping y Backlog del Producto
-- Story Mapping  
-- Backlog del producto  
-- Planeación del Sprint 1  
+## 1.2 Personas y roles del proyecto
 
-4. Diseño de la Arquitectura
-- Alcance del MVP  
-- Dimensiones del sistema y requisitos no funcionales  
-- Modelado del dominio  
-- Descripción de los componentes  
-- Diagrama de componentes del sistema  
+## 1.3 Público objetivo y contexto
 
-5. Diseño de Interfaces
-- Prototipo  
-- Prueba de prototipo  
+## 1.4 Descripción del proceso de interacción
 
-6. Evidencias de Ceremonias
-- Actas de reuniones  
-- Fotografías  
-- Grabaciones  
+## 1.5 Glosario de términos
 
-7. Sustentación
-- Sustentación para el cliente  
-- Sustentación para el profesor  
+# 2. Determinación de Necesidades
+
+## 2.1 Requisitos funcionales
+
+## 2.2 Análisis de la competencia
+
+# 3. User Story Mapping y Backlog del Producto
+
+## 3.1 Story Mapping
+
+## 3.2 Backlog del producto
+
+## 3.3 Planeación del Sprint 1
+
+# 4. Diseño de la Arquitectura
+
+## 4.1 Alcance del MVP
+
+## 4.2 Dimensiones del sistema y requisitos no funcionales
+
+## 4.3 Modelado del dominio
+
+## 4.4 Descripción de los componentes
+
+## 4.5 Diagrama de componentes del sistema
+
+# 5. Diseño de Interfaces
+
+## 5.1 Prototipo
+
+## 5.2 Prueba de prototipo
+
+# 6. Evidencias de Ceremonias
+
+## 6.1 Actas de reuniones
+
+## 6.2 Fotografías
+
+## 6.3 Grabaciones
 
 </details>
 
