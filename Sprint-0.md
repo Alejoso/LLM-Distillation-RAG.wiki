@@ -238,6 +238,8 @@ Adicionalmente, se presenta la entidad **Documento**, la cual corresponde a la a
 
 ### 4.5 Diagrama de componentes del sistema
 
+![WhatsApp Image 2026-02-06 at 10 26 32 PM](https://github.com/user-attachments/assets/e10d44b3-8ed3-401d-b6f8-5f8baf2abd15)
+
 ## 5. Diseño de Interfaces
 
 ### 5.1 Prototipo
