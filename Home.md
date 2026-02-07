@@ -5,7 +5,7 @@ En este espacio se documentan todos los entregables de cada sprint, las decision
 
 ---
 
-## Entregables
+# Entregables
 
 <details>
 <summary>Sprint 0 – Definición del Producto</summary>
