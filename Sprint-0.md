@@ -31,6 +31,109 @@ Adicionalmente, el sistema podrá interactuar con servicios externos para la ges
 
 ### 1.5 Glosario de términos
 
+- LLM (Large Language Model):  
+Modelo de lenguaje entrenado con grandes volúmenes de texto capaz de comprender y generar lenguaje natural. En el proyecto se utiliza tanto como modelo teacher como student.
+
+- Destilación de Modelos:  
+Técnica que transfiere el conocimiento de un modelo grande a uno más pequeño, reduciendo costos computacionales y manteniendo un desempeño aceptable.
+
+- Teacher Model:  
+Modelo de mayor tamaño y capacidad que guía el aprendizaje del modelo student durante el proceso de destilación.
+
+- Student Model:  
+Modelo más ligero que aprende a imitar el comportamiento del teacher y es el modelo final evaluado en el proyecto.
+
+- Destilación Simple de LLM:  
+Proceso de destilación donde el modelo student aprende únicamente a partir de las respuestas generadas por el teacher, sin utilizar información externa.
+
+- RAG (Retrieval-Augmented Generation):  
+Arquitectura que combina un modelo generativo con un sistema de recuperación de información externa para generar respuestas más informadas.
+
+- Destilación de LLM con RAG:  
+Enfoque de destilación en el cual el modelo student aprende a partir de un teacher que utiliza RAG, incorporando conocimiento externo durante el entrenamiento.
+
+- Retriever:  
+Componente del sistema RAG encargado de recuperar documentos relevantes desde una base de conocimiento a partir de una consulta de entrada.
+
+- Base de Conocimiento:  
+Conjunto de documentos externos utilizados por el sistema RAG para enriquecer la generación de respuestas.
+
+- Métricas de Evaluación:  
+Medidas cuantificables utilizadas para comparar la destilación simple y la destilación con RAG, considerando calidad de respuesta, relevancia y eficiencia.
+
+- Latencia:  
+Tiempo que tarda el modelo en generar una respuesta, utilizado como métrica de eficiencia computacional.
+
+- Embeddings:  
+Representaciones vectoriales de textos que capturan su significado semántico. Permiten comparar consultas y documentos mediante medidas de similitud y son fundamentales para los procesos de recuperación de información en sistemas RAG.
+
+- Vector Database (Base de Datos Vectorial):  
+Sistema de almacenamiento especializado en guardar y consultar vectores de alta dimensión. Se utiliza para realizar búsquedas por similitud semántica de manera eficiente y es un componente clave en la arquitectura RAG.
+
+- Context Augmentation:  
+Proceso de enriquecer la entrada del modelo generativo con información externa recuperada.
+
+- Chunking:  
+Técnica que divide documentos largos en fragmentos más pequeños para mejorar la calidad de los embeddings y el proceso de recuperación de información.
+
+- Query Embedding:  
+Embedding generado a partir de la consulta del usuario, utilizado para compararlo con los embeddings almacenados en la base de datos vectorial.
+
+- Document Embedding:  
+Embedding generado a partir de documentos o fragmentos de texto almacenados en la base de conocimiento.
+
+- Overlapping:  
+Técnica utilizada junto con el chunking que consiste en solapar parcialmente fragmentos consecutivos de un documento con el fin de preservar contexto y mejorar la recuperación de información relevante.
+
+- Métricas de Similitud:  
+Medidas matemáticas utilizadas para cuantificar la cercanía semántica entre embeddings en un espacio vectorial de alta dimensión.
+
+- Similitud de Coseno:  
+Métrica de similitud que calcula el coseno del ángulo entre dos vectores y se utiliza ampliamente para comparar embeddings en sistemas de recuperación de información.
+
+- LLM as a Judge:  
+Enfoque de evaluación en el cual un modelo de lenguaje actúa como evaluador automático de las respuestas generadas, calificando aspectos como relevancia, coherencia y calidad semántica.
+
+- Baseline:  
+Nivel de desempeño inicial utilizado como punto de comparación. En este proyecto corresponde al rendimiento del modelo teacher sin el uso de RAG.
+
+- Lessons:  
+Conjunto de datos de entrenamiento curado y generado por el modelo teacher. Incluye consultas, razonamientos intermedios y respuestas finales utilizadas por el modelo student para aprender.
+
+- Data Synthesis:  
+Proceso mediante el cual un modelo de lenguaje genera automáticamente sus propios datos de entrenamiento, reduciendo la necesidad de anotación humana y permitiendo escalar el proceso de aprendizaje.
+
+- Soft Targets:  
+Distribuciones de probabilidad producidas por el modelo teacher sobre las posibles salidas, utilizadas durante la destilación para proporcionar información más rica que una respuesta discreta.
+
+- Distillation Training Loop:  
+Ciclo de entrenamiento en el cual el modelo student genera predicciones, las compara con las soft targets del modelo teacher, calcula una función de pérdida y ajusta sus parámetros para aproximar su comportamiento.
+
+- KL Divergence (Kullback-Leibler Divergence):  
+Métrica utilizada para medir la diferencia entre dos distribuciones de probabilidad. En destilación se emplea para cuantificar qué tan cercana es la distribución del modelo student a la del teacher.
+
+- Perplexity:  
+Métrica que evalúa la capacidad de un modelo de lenguaje para predecir una secuencia de texto. Valores más bajos indican un mejor ajuste del modelo a los datos de evaluación.
+
+- Factual Accuracy:  
+Medida que evalúa el grado en que las respuestas generadas por el modelo corresponden a hechos verificables y correctos.
+
+- Hallucination Rates:  
+Frecuencia con la que un modelo genera información incorrecta, inexistente o no sustentada por los datos de entrada o la base de conocimiento.
+
+- Logical Hallucination:  
+Tipo de alucinación en la cual el modelo utiliza hechos correctos pero sigue una cadena de razonamiento incorrecta o inconsistente.
+
+- Knowledge Hallucination:  
+Tipo de alucinación en la cual el modelo afirma de manera confiada información que no existe en la base de conocimiento ni en las fuentes utilizadas.
+
+- Reasoning (Chain of Thought):  
+Proceso de razonamiento paso a paso que sigue un modelo de lenguaje para llegar desde una consulta inicial hasta una respuesta final.
+
+- Performance Profiling:  
+Proceso de medición y análisis del desempeño técnico de un modelo, incluyendo métricas como latencia, uso de memoria y eficiencia computacional.
+
+
 ## 2. Determinación de Necesidades
 
 ### 2.1 Requisitos funcionales
