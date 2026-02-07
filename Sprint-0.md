@@ -174,9 +174,9 @@ Proceso de medición y análisis del desempeño técnico de un modelo, incluyend
 | RF-03 | El equipo **DEBE** mapear y documentar técnicas de destilación aplicables al caso de estudio para justificar las decisiones metodológicas. |
 | RF-04 | El equipo **DEBE** mapear y documentar enfoques de RAG y variantes (retrieval, reranking y chunking) relevantes para el caso. |
 | RF-05 | El equipo **DEBE** revisar y seleccionar métodos estadísticos usados en comparativos de modelos y documentar su justificación. |
-| RF-06 | El equipo **DEBE** seleccionar/obtener el dataset del estudio y definir el esquema de partición (train/val/test). El sistema **DEBE** aplicar dicha partición de forma consistente en entrenamiento y evaluación. |
+| RF-06 | El equipo **DEBE** seleccionar/obtener el dataset del estudio y definir el esquema de partición (train/val/test). |
 | RF-07 | El sistema **DEBE** implementar un pipeline de destilación predeterminado (sin recuperación externa de información) para entrenar un modelo student a partir de un teacher. |
-| RF-08 | El equipo **DEBE** definir el formato de supervisión (logits, respuestas o cadenas cortas). El sistema **DEBE** permitir configurarlo y utilizarlo durante la destilación. |
+| RF-08 | El equipo **DEBE** definir el formato de supervisión (logits, respuestas o cadenas cortas). |
 | RF-09 | El sistema **DEBE** entrenar el modelo student baseline y **DEBE** generar y almacenar checkpoints del entrenamiento según una política definida. |
 | RF-10 | El equipo **DEBE** definir el diseño de la arquitectura teacher con RAG. El sistema **DEBE** implementar dicha arquitectura para generar supervisión basada en contexto recuperado. |
 | RF-11 | El equipo **DEBE** definir la estrategia de chunking y embeddings. El sistema **DEBE** implementarla para indexación y recuperación del corpus. |
