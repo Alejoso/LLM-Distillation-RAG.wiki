@@ -228,6 +228,16 @@ Los resultados serán analizados a partir de un conjunto de criterios de evaluac
 
 ### 4.2 Dimensiones del sistema y requisitos no funcionales
 
+Este sistema se concibe como un prototipo de investigación orientado a ejecutar experimentos reproducibles y a soportar una demo académica en Streamlit, no como un servicio de producción. Por tanto, se espera un uso de baja concurrencia (aprox. 1–3 usuarios simultáneos) y una carga moderada (del orden de 1–5 solicitudes por segundo en picos breves). La meta de rendimiento es mantener una latencia interactiva para consultas individuales bajo estas condiciones, y en caso de sobrecarga o fallos el sistema debe manejarlos de forma robusta dando información al usuario sobre lo ocurrido. El alcance experimental también se acota por el tamaño del escenario: el RAG operará sobre un corpus definido para el estudio (con límites explícitos en número de documentos/chunks, top-k recuperado y longitud máxima de prompts/contexto).
+
+#### Requisitos no funcionales
+
+1. Manejo robusto de fallos (timeouts, reintentos, fallback)
+2. UI clara para comparar lado a lado (sin ambigüedad)
+3. Latencia máxima por consulta en la demo
+4. Arquitectura modular (UI / core / evaluación / datos)
+5. Compatibilidad multi-OS (Windows/Linux)
+
 ### 4.3 Modelado del dominio
 
 Dado que el presente proyecto tiene un carácter investigativo y teórico, no cuenta con un componente significativo asociado al dominio del negocio. No obstante, uno de los elementos centrales del desarrollo es la implementación de un esquema de *Retrieval-Augmented Generation* (RAG) para uno de los modelos de lenguaje maestros.
@@ -242,8 +252,19 @@ En el diagrama se identifica la entidad **Chunk**, la cual representa una porci�
 
 Adicionalmente, se presenta la entidad **Documento**, la cual corresponde a la agregación lógica de todos los *chunks* que conforman un mismo texto fuente. Finalmente, el atributo **Embedding** representa la codificación vectorial semántica del contenido textual de cada *chunk*, utilizada posteriormente en los procesos de recuperación y generación de respuestas dentro del sistema RAG.
 
-
 ### 4.4 Descripción de los componentes
+
+**LLM maestro**: Modelo de mayor capacidad que actúa como _teacher_ en el proceso de destilación. Genera salidas supervisadas (p. ej., respuestas y/o distribuciones) y/o ejemplos sintéticos que sirven como señal de entrenamiento para los modelos estudiantes. En la variante con RAG, el maestro incorpora evidencia recuperada desde la base vectorial para producir respuestas más informadas.
+
+**LLM estudiante A (baseline)**: Modelo resultante de la destilación **sin** apoyo de RAG en el teacher. Se integra directamente en la aplicación y responde a las consultas del usuario en tiempo de inferencia.
+
+**LLM estudiante B (teacher con RAG)**: Modelo resultante de la destilación donde el _teacher_ utiliza un sistema RAG durante la generación de la señal de entrenamiento. Este estudiante también se integra directamente en la aplicación para responder consultas. _(Nota: el uso de RAG ocurre en el teacher durante destilación, no necesariamente en el estudiante en producción.)_
+
+**Sistema RAG**: Subsistema encargado de recuperar contexto relevante desde una base de datos vectorial (embeddings) a partir de una consulta. Proporciona al LLM maestro fragmentos de información (top-k) que este usa para generar respuestas con mayor soporte en conocimiento externo.
+
+**Base de datos vectorial**: Almacena documentos y/o _chunks_ del dominio seleccionado junto con sus embeddings, permitiendo búsqueda semántica eficiente. Su propósito es habilitar el acceso a información específica del dominio que el modelo no necesariamente vio durante su entrenamiento original.
+
+**App**: Interfaz (GUI) donde el usuario ingresa prompts y compara, lado a lado, las respuestas del estudiante A y del estudiante B. Además, presenta métricas asociadas al desempeño para apoyar el análisis comparativo del estudio.
 
 ### 4.5 Diagrama de componentes del sistema
 
@@ -258,6 +279,18 @@ Dentro de la concepción del proyecto, se tienen ciertas metricas preliminares p
 [Link de visualización Prototipo](https://www.figma.com/proto/UAQafADniVv5zuOM9HQTR0/LLM-Distillation-vs-RAG?node-id=30-140&p=f&t=F4vihaGeNA1p2txO-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A3)
 
 ### 5.2 Prueba de prototipo
+
+**LLM maestro**: Modelo de mayor capacidad que actúa como _teacher_ en el proceso de destilación. Genera salidas supervisadas (p. ej., respuestas y/o distribuciones) y/o ejemplos sintéticos que sirven como señal de entrenamiento para los modelos estudiantes. En la variante con RAG, el maestro incorpora evidencia recuperada desde la base vectorial para producir respuestas más informadas.
+
+**LLM estudiante A (baseline)**: Modelo resultante de la destilación **sin** apoyo de RAG en el teacher. Se integra directamente en la aplicación y responde a las consultas del usuario en tiempo de inferencia.
+
+**LLM estudiante B (teacher con RAG)**: Modelo resultante de la destilación donde el _teacher_ utiliza un sistema RAG durante la generación de la señal de entrenamiento. Este estudiante también se integra directamente en la aplicación para responder consultas. _(Nota: el uso de RAG ocurre en el teacher durante destilación, no necesariamente en el estudiante en producción.)_
+
+**Sistema RAG**: Subsistema encargado de recuperar contexto relevante desde una base de datos vectorial (embeddings) a partir de una consulta. Proporciona al LLM maestro fragmentos de información (top-k) que este usa para generar respuestas con mayor soporte en conocimiento externo.
+
+**Base de datos vectorial**: Almacena documentos y/o _chunks_ del dominio seleccionado junto con sus embeddings, permitiendo búsqueda semántica eficiente. Su propósito es habilitar el acceso a información específica del dominio que el modelo no necesariamente vio durante su entrenamiento original.
+
+**App**: Interfaz (GUI) donde el usuario ingresa prompts y compara, lado a lado, las respuestas del estudiante A y del estudiante B. Además, presenta métricas asociadas al desempeño para apoyar el análisis comparativo del estudio.
 
 ## 6. Evidencias de Ceremonias
 
