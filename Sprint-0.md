@@ -213,6 +213,21 @@ https://github.com/users/Alejoso/projects/6/views/1
 
 ### 4.3 Modelado del dominio
 
+## Modelado del dominio
+
+Dado que el presente proyecto tiene un carácter investigativo y teórico, no cuenta con un componente significativo asociado al dominio del negocio. No obstante, uno de los elementos centrales del desarrollo es la implementación de un esquema de *Retrieval-Augmented Generation* (RAG) para uno de los modelos de lenguaje maestros.
+
+En este contexto, y considerando que dicha arquitectura se apoya en una base de datos vectorial para realizar una recuperación eficiente y precisa de la información utilizada durante la generación de respuestas, se presenta a continuación el diagrama entidad–relación correspondiente a esta base de datos:
+
+<img width="888" height="330" alt="ERP2" src="https://github.com/user-attachments/assets/222c1a51-9eb2-44e5-a384-c841a301a79c" />
+
+*Figura: Diagrama Entidad–Relación de la base de datos vectorial*
+
+En el diagrama se identifica la entidad **Chunk**, la cual representa una porción de texto almacenada en la base de datos vectorial. Las instancias de esta entidad son el resultado del proceso de *text chunking*, en el cual se define de manera uniforme el tamaño de cada fragmento, así como el grado de superposición (*overlapping*) entre fragmentos consecutivos. Esta superposición permite duplicar los últimos caracteres de un *chunk* en el siguiente, con el fin de preservar el contexto semántico del texto original.
+
+Adicionalmente, se presenta la entidad **Documento**, la cual corresponde a la agregación lógica de todos los *chunks* que conforman un mismo texto fuente. Finalmente, el atributo **Embedding** representa la codificación vectorial semántica del contenido textual de cada *chunk*, utilizada posteriormente en los procesos de recuperación y generación de respuestas dentro del sistema RAG.
+
+
 ### 4.4 Descripción de los componentes
 
 ### 4.5 Diagrama de componentes del sistema
