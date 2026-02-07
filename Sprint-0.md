@@ -187,7 +187,7 @@ Proceso de medición y análisis del desempeño técnico de un modelo, incluyend
 | RF-16 | El sistema **DEBE** implementar evaluación automática mediante métricas específicas de la tarea. |
 | RF-17 | El sistema **DEBE** mostrar las respuestas de baseline y teacher+RAG en comparación lado a lado, para que el usuario pueda interactuar con los LLM estudiantes. |
 | RF-18 | El sistema **DEBERÍA** mostrar un panel de resultados globales del estudio, incluyendo métricas agregadas y comparaciones entre enfoques. |
-| RF-19 | El sistema **DEBERÍA** mostrar las métricas y resultados asociados prompt para ambos enfoques. |
+| RF-19 | El sistema **PUEDE** mostrar las métricas exactas asociadas a un prompt.  |
 | RF-20 | El usuario **PUEDE** exportar resultados en formatos CSV, JSON y PDF. |
 
 ### 2.2 Análisis de la competencia
