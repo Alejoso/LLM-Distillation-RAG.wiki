@@ -15,10 +15,17 @@ Como respuesta a esta necesidad, el proyecto propone el desarrollo de un softwar
 
 Ambos enfoques serán evaluados utilizando métricas objetivas y cuantificables, con el fin de determinar cuál proceso de destilación genera un mejor desempeño. De esta manera, el proyecto busca aportar evidencia que sirva como base para la toma de decisiones en el diseño y optimización de sistemas basados en LLMs.
 
-
 ### 1.2 Personas y roles del proyecto
 
 ### 1.3 Público objetivo y contexto
+
+El sistema a desarrollar está orientado principalmente a investigadores de la empresa Provectus, quienes actúan como cliente del proyecto. Estos usuarios cuentan con formación técnica en áreas relacionadas con ciencia de datos, aprendizaje automático y modelos de lenguaje, y están interesados en analizar y comparar el desempeño de diferentes técnicas de destilación de LLMs.
+
+Los investigadores interactuarán con el sistema con el fin de observar los diferentes escenarios de destilación y analizar los resultados obtenidos. Se espera que los usuarios tengan conocimientos previos sobre modelos de lenguaje, metodologías experimentales y análisis de resultados, por lo que el sistema prioriza la claridad en la presentación de métricas y resultados.
+
+En cuanto al contexto tecnológico, el sistema se ejecutará en un entorno computacional que permita el entrenamiento y evaluación de modelos de lenguaje. Esto incluye infraestructura de software compuesta por sistemas operativos basados en Linux, bibliotecas especializadas en aprendizaje automático y procesamiento de lenguaje natural. A nivel de hardware, el sistema interactuará con equipos de cómputo de alto rendimiento, preferiblemente con acceso a unidades de procesamiento gráfico (GPU), necesarias para la ejecución eficiente de los procesos de destilación y evaluación.
+
+Adicionalmente, el sistema podrá interactuar con servicios externos para la gestión de datos, almacenamiento de resultados y recuperación de información en el caso del enfoque basado en RAG.
 
 ### 1.4 Descripción del proceso de interacción
 
