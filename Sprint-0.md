@@ -234,7 +234,7 @@ Este sistema se concibe como un prototipo de investigación orientado a ejecutar
 
 1. Manejo robusto de fallos (timeouts, reintentos, fallback)
 2. UI clara para comparar lado a lado (sin ambigüedad)
-3. Latencia máxima por consulta en la demo
+3. Controlar la latencia máxima por consulta en la demo
 4. Arquitectura modular (UI / core / evaluación / datos)
 5. Compatibilidad multi-OS (Windows/Linux)
 
