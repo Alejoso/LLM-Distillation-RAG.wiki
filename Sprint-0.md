@@ -209,6 +209,14 @@ https://github.com/users/Alejoso/projects/6/views/1
 
 ### 4.1 Alcance del MVP
 
+El presente desarrollo de software tiene como finalidad, más allá de su despliegue en un entorno productivo, constituirse como un ejercicio investigativo. Esta iniciativa busca permitir tanto al **equipo de desarrollo** como al cliente **Mateo Ríos Querubín** y a la empresa que representa, **Provectus**, obtener conclusiones técnicas sobre el uso o no uso de un sistema Retrieval-Augmented Generation (RAG) aplicado a un LLM maestro, previo al proceso de destilación del modelo. Asimismo, se pretende analizar el impacto de esta decisión en el desempeño del LLM estudiante.
+
+En este contexto, el proyecto prioriza la experimentación controlada sobre la construcción de un sistema orientado a producción. Por lo tanto, el alcance funcional del sistema será deliberadamente limitado en términos de reglas de negocio, modelado extensivo de entidades y componentes UX/UI.
+
+En contraste, el desarrollo tendrá un enfoque principalmente orientado al Backend, donde se concentrarán los esfuerzos de diseño, implementación y evaluación, especialmente en los mecanismos de integración entre RAG, el entrenamiento y la destilación de modelos de lenguaje, con el objetivo de soportar una aplicación web optimizada para computadores.
+
+Los resultados serán analizados a partir de un conjunto de criterios de evaluación definidos durante las fases posteriores del proyecto, los cuales estarán orientados a observar el impacto del uso de RAG en el desempeño, eficiencia y comportamiento general del modelo estudiante frente al modelo maestro, con el objetivo de generar conocimiento aplicable a futuros desarrollos.
+
 ### 4.2 Dimensiones del sistema y requisitos no funcionales
 
 ### 4.3 Modelado del dominio
