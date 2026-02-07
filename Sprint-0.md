@@ -4,6 +4,18 @@
 
 ### 1.1 Descripción del problema y su solución software
 
+El proyecto que se desarrollará aborda una necesidad investigativa relacionada con la evaluación de técnicas de destilación aplicadas a modelos de lenguaje de gran tamaño (LLMs). En particular, se busca analizar qué enfoque de destilación ofrece un mejor desempeño cuando se evalúa mediante métricas objetivas y cuantificables.
+
+Actualmente existe la destilación tradicional que se basa en entrenar un LLM pequeño mediante un LLM grande, para posteriormente agregarle un sistema RAG. La propuesta que ofrecemos consiste en alimentar el LLM grande con el RAG antes del proceso de destilación. Sin embargo, no es evidente cuál de estas técnicas produce mejores resultados en términos de calidad, eficiencia y desempeño del modelo resultante.
+
+Como respuesta a esta necesidad, el proyecto propone el desarrollo de un software experimental que permita llevar a cabo una comparación sistemática entre ambos enfoques. El sistema implementará dos escenarios principales:
+
+- Destilación clásica de un LLM profesor hacia un LLM estudiante.
+- Destilación de un LLM profesor apoyado por un sistema RAG hacia un LLM estudiante.
+
+Ambos enfoques serán evaluados utilizando métricas objetivas y cuantificables, con el fin de determinar cuál proceso de destilación genera un mejor desempeño. De esta manera, el proyecto busca aportar evidencia que sirva como base para la toma de decisiones en el diseño y optimización de sistemas basados en LLMs.
+
+
 ### 1.2 Personas y roles del proyecto
 
 ### 1.3 Público objetivo y contexto
