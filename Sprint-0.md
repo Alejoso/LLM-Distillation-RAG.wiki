@@ -211,9 +211,7 @@ En un primer momento, se encontraron 3 artículos relacionados con el tema de in
 
 ### 3.1 Story Mapping
 
-<img src="https://github.com/user-attachments/assets/11458769-893b-4a4a-bcf4-3d5066eab980"
-     alt="Story Mapping P2"
-     width="900">
+[![Story Mapping P2](https://github.com/user-attachments/assets/11458769-893b-4a4a-bcf4-3d5066eab980)](https://github.com/user-attachments/assets/11458769-893b-4a4a-bcf4-3d5066eab980)
 
 ### 3.2 Backlog del producto
 
