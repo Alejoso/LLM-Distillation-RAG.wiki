@@ -208,6 +208,8 @@ Proceso de medición y análisis del desempeño técnico de un modelo, incluyend
 
 ### 2.1 Requisitos funcionales
 
+Tras haber tenido una reunion con todo el equipo de trabajo ([Foto](#62-fotografías)), y habiendo aplicado la técnica de _poker planning_ para la priorización de requisitos, se llego a la conclusión de que las épicas y las necesidades del proyecto se dividen en los siguientes requisitos funcionales para el producto: 
+
 | **ID**  | **Requisito** |
 |---|---|
 | RF-01 | El equipo **DEBE** delimitar explícitamente el alcance del estudio comparativo entre destilación baseline y destilación basada en teacher con RAG. |
