@@ -66,6 +66,39 @@ A (Destilación tradicional)
 B (Destilación con RAG en el LLM Profesor)
 En cada tarjeta, el sistema presenta el valor correspondiente a la métrica seleccionada, permitiendo contrastar desempeño de manera directa.
 
+flowchart TD
+    A[Actor: Investigador de Provectus<br/>o Usuario casual] --> B[Ingresar a la plataforma web]
+    B --> C[Barra de navegación<br/>Home | News | PlayGround | Dashboard]
+
+    C --> D[Home<br/>Presentación del proyecto y propósito]
+    D --> E{¿Presiona "Explore"?}
+    E -- Sí --> F[News<br/>Tarjetas informativas + Filtros por categorías]
+    E -- No --> C
+
+    F --> G{¿Ir a PlayGround?}
+    G -- Sí --> H[PlayGround<br/>Escribir pregunta de evaluación]
+    G -- No --> C
+
+    H --> I[Click "Throw it"]
+    I --> J[Condición A<br/>Destilación tradicional]
+    I --> K[Condición B<br/>Teacher con RAG]
+
+    J --> L[Respuesta A]
+    K --> M[Respuesta B]
+    L --> N[Mostrar comparación lado a lado<br/>A vs B]
+    M --> N
+
+    N --> O{¿Click "Analyze results"?}
+    O -- Sí --> P[Consolidar ejecución<br/>Registrar resultados y métricas]
+    O -- No --> H
+
+    P --> Q[Dashboard<br/>Seleccionar métrica a visualizar]
+    Q --> R[Mostrar 2 tarjetas comparables<br/>A (tradicional) vs B (RAG)]
+    R --> S{¿Nueva pregunta?}
+    S -- Sí --> H
+    S -- No --> T[Fin / Salir]
+
+
 ### 1.5 Glosario de términos
 
 - LLM (Large Language Model):  
