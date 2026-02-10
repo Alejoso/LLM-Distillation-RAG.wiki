@@ -65,8 +65,9 @@ B (Destilación con RAG en el LLM Profesor)
 En cada tarjeta, el sistema presenta el valor correspondiente a la métrica seleccionada, permitiendo contrastar desempeño de manera directa.
 
 ### Diagrama de Flujo:
+```mermaid
 flowchart TD
-    A["Actor: Investigador de Provectus<br/>o Usuario casual"] --> B["Ingresar a la plataforma web"]
+    A["Actor: Investigador<br/>o Usuario casual"] --> B["Ingresar a la plataforma web"]
     B --> C["Barra de navegación<br/>Home · News · PlayGround · Dashboard"]
 
     C --> D["Home<br/>Presentación del proyecto y propósito"]
@@ -96,6 +97,7 @@ flowchart TD
     R --> S{¿Nueva pregunta?}
     S -- "Sí" --> H
     S -- "No" --> T["Fin / Salir"]
+```
 
 ### 1.5 Glosario de términos
 
