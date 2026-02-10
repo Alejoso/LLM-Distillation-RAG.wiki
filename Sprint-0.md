@@ -36,6 +36,10 @@ Por otro lado, la aplicación podrá ejecutarse en Linux y Windows, priorizando 
 
 Adicionalmente, el sistema podrá interactuar con servicios externos para la gestión de datos, almacenamiento de resultados y recuperación de información en el caso del enfoque basado en RAG.
 
+#### Diagrama de contexto:
+<img width="891" height="451" alt="Diagrama de Contexto drawio" src="https://github.com/user-attachments/assets/a66e45ad-3d08-4849-abb5-c8f0977e8f0b" />
+
+
 ### 1.4 Descripción del proceso de interacción
 
 El Investigador de Provectus, o Usuario casual, interactúa con una plataforma web diseñada para comparar dos condiciones experimentales asociadas al proceso de destilación: A (Destilación tradicional) y B (Destilación con uso de RAG en el LLM Profesor).
