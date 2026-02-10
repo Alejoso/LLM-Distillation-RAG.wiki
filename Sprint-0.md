@@ -19,10 +19,10 @@ Ambos enfoques serán evaluados utilizando métricas objetivas y cuantificables,
 
 | **Nombre**       | **Correo**                                                | **Foto** | **Rol**                                  |
 | ---------------- | --------------------------------------------------------- | -------- | ---------------------------------------- |
-| Alejandro Tirado | [[atirador1@eafit.edu.co](mailto:atirador1@eafit.edu.co)] | [Foto](#62-fotografias)| Arquitecto RAG                           |
-| Simon Garcia     | [[ssgarciav@eafit.edu.co](mailto:ssgarciav@eafit.edu.co)] | [Foto](#62-fotografias)      | Ingeniero de entrenamiento de modelos    |
-| Juan Trujillo    | [[jetrujillm@eafit.edu.co](mailto:jetrujillm@eafit.edu.co)] | [Foto](#62-fotografias)      | Ingeniero de datos          |
-| Andrés Pérez     | [[aperezq@eafit.edu.co](mailto:aperezq@eafit.edu.co)] | [Foto](#62-fotografias)     | Especialista en evaluación del desempeño |
+| Alejandro Tirado | [[atirador1@eafit.edu.co](mailto:atirador1@eafit.edu.co)] | [Foto](#62-fotografías)| Arquitecto RAG                           |
+| Simon Garcia     | [[ssgarciav@eafit.edu.co](mailto:ssgarciav@eafit.edu.co)] | [Foto](#62-fotografías)      | Ingeniero de entrenamiento de modelos    |
+| Juan Trujillo    | [[jetrujillm@eafit.edu.co](mailto:jetrujillm@eafit.edu.co)] | [Foto](#62-fotografías)      | Ingeniero de datos          |
+| Andrés Pérez     | [[aperezq@eafit.edu.co](mailto:aperezq@eafit.edu.co)] | [Foto](#62-fotografías)     | Especialista en evaluación del desempeño |
 
 ### 1.3 Público objetivo y contexto
 
