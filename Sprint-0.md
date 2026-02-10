@@ -314,5 +314,4 @@ Dentro de la concepción del proyecto, se tienen ciertas metricas preliminares p
 
 ### 6.2 Fotografías
 <img width="1600" height="550" alt="image" src="https://github.com/user-attachments/assets/7fd79af2-b137-4407-8aa5-6e6c54b01344" />
-<img width="1280" height="700" alt="image" src="https://github.com/user-attachments/assets/c70db451-b861-44b3-9823-bc32b8696f03" />
-
+<img width="1280" height="750" alt="image" src="https://github.com/user-attachments/assets/2a18aa55-7979-407e-be45-7e3331d38d61" />
