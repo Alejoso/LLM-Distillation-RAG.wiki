@@ -37,8 +37,9 @@ Por otro lado, la aplicación podrá ejecutarse en Linux y Windows, priorizando 
 Adicionalmente, el sistema podrá interactuar con servicios externos para la gestión de datos, almacenamiento de resultados y recuperación de información en el caso del enfoque basado en RAG.
 
 #### Diagrama de contexto:
+<img width="892" height="411" alt="Diagrama de Contexto drawio (2)" src="https://github.com/user-attachments/assets/8942574c-514d-471c-9235-ccf3d95b197f" />
 
-<img width="892" height="411" alt="Diagrama de Contexto drawio (1)" src="https://github.com/user-attachments/assets/1378819f-ed8f-4ade-8f5c-f76aedfae383" />
+
 
 
 ### 1.4 Descripción del proceso de interacción
