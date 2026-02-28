@@ -18,6 +18,18 @@ Provectus aspira a convertirse en "_the world's most accountable AI partner – 
 
 ### 2.1 Investigación de mercado
 
+**Dimensión Económica:**
+
+El mercado de la IA generativa, impulsado por los LLMs, se encuentra en una fase de expansión acelerada. Según el informe "_The Economic Potential of Generative AI_" (publicado por [McKinsey & Company](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier)), esta tecnología podría añadir entre 2.6 y 4.4 billones de dólares anuales a la economía global. Paralelamente, "_Hype Cycle for Artificial Intelligence_" (publicado en [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-08-05-gartner-hype-cycle-identifies-top-ai-innovations-in-2025)) sitúa a los LLMs en la fase de "meseta de productividad", indicando una maduración tecnológica y una creciente adopción empresarial. Esta adopción, sin embargo, enfrenta dos barreras críticas: el costo computacional y la necesidad de precisión en dominios específicos.
+
+**Dimensión Tecnologica e Innovación**
+
+En respuesta a estas barreras, la literatura técnica reciente evidencia dos corrientes de innovación claras:
+
+Eficiencia mediante Destilación: Publicaciones como "_DistilBERT, a distilled version of BERT_" ([Sanh et al., 2020](https://arxiv.org/abs/1910.01108)) sentaron las bases, pero investigaciones más recientes como "_The RefinedWeb Dataset for Falcon LLM_" ([Penedo et al., 2023](https://arxiv.org/abs/2306.01116)) y el lanzamiento de la familia Phi de Microsoft en 2024 muestran el esfuerzo industrial por crear modelos "pequeños pero altamente capaces" mediante técnicas avanzadas de destilación y curado de datos.
+
+Precisión mediante RAG: La arquitectura RAG se ha convertido en el estándar de facto para integrar conocimiento actualizado y externo. El posterior auge de frameworks como LangChain y LlamaIndex (2023-2025) confirma su adopción masiva en el desarrollo de aplicaciones empresariales.
+
 ### 2.2 Segmentación del Mercado
 
 El mercado objetivo del sistema que se quiere desarrollar se segmenta en función del nivel de especialización técnica, el contexto organizacional y la necesidad específica relacionada con la optimización de modelos de lenguaje mediante destilación y arquitecturas RAG.
