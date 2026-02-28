@@ -26,9 +26,9 @@ El mercado de la IA generativa, impulsado por los LLMs, se encuentra en una fase
 
 En respuesta a estas barreras, la literatura técnica reciente evidencia dos corrientes de innovación claras:
 
-Eficiencia mediante Destilación: Publicaciones como "_DistilBERT, a distilled version of BERT_" ([Sanh et al., 2020](https://arxiv.org/abs/1910.01108)) sentaron las bases, pero investigaciones más recientes como "_The RefinedWeb Dataset for Falcon LLM_" ([Penedo et al., 2023](https://arxiv.org/abs/2306.01116)) y el lanzamiento de la familia Phi de Microsoft en 2024 muestran el esfuerzo industrial por crear modelos "pequeños pero altamente capaces" mediante técnicas avanzadas de destilación y curado de datos.
+- Eficiencia mediante Destilación: Publicaciones como "_DistilBERT, a distilled version of BERT_" ([Sanh et al., 2020](https://arxiv.org/abs/1910.01108)) sentaron las bases, pero investigaciones más recientes como "_The RefinedWeb Dataset for Falcon LLM_" ([Penedo et al., 2023](https://arxiv.org/abs/2306.01116)) y el lanzamiento de la familia Phi de Microsoft en 2024 muestran el esfuerzo industrial por crear modelos "pequeños pero altamente capaces" mediante técnicas avanzadas de destilación y curado de datos.
 
-Precisión mediante RAG: La arquitectura RAG se ha convertido en el estándar de facto para integrar conocimiento actualizado y externo. El posterior auge de frameworks como LangChain y LlamaIndex (2023-2025) confirma su adopción masiva en el desarrollo de aplicaciones empresariales.
+- Precisión mediante RAG: La arquitectura RAG se ha convertido en el estándar de facto para integrar conocimiento actualizado y externo. El posterior auge de frameworks como LangChain y LlamaIndex (2023-2025) confirma su adopción masiva en el desarrollo de aplicaciones empresariales.
 
 ### 2.2 Segmentación del Mercado
 
