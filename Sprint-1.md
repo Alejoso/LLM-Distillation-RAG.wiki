@@ -133,13 +133,9 @@ La estructura utilizada para los Casos de Prueba es la siguiente:
 - **Criterio de Aceptación asociado**
 - **Descripción del Caso de Prueba**
 
----
-
-## Enlace al Backlog
-
 Para verificar la totalidad de las Historias de Usuario, sus criterios de aceptación y los Casos de Prueba asociados, puede redirigirse al backlog completo en el siguiente enlace:
 
-🔗 [Enlace al Backlog](https://github.com/users/Alejoso/projects/6)
+[Enlace al Backlog](https://github.com/users/Alejoso/projects/6)
 
 ### 4.2 Ejecución de Pruebas y Reporte de Errores
 
