@@ -106,6 +106,41 @@ De esta manera, el sistema no solo implementa un experimento comparativo, sino q
 
 ### 4.1 Casos de Pruebas
 
+En esta sección se documentan los Casos de Prueba (CP) asociados a las Historias de Usuario (HU) del proyecto.
+
+Inicialmente, según lo establecido en el entregable, las HU del Sprint 1 debían contar con criterios de aceptación y casos de prueba funcionales asociados en la herramienta de gestión de proyectos (Backlog). Sin embargo, se realizó la definición de Casos de Prueba no solo para las historias del Sprint 1, sino para la totalidad del backlog del proyecto.
+
+Para cada Historia de Usuario se estructuró la información de la siguiente manera:
+
+- Definición de la HU (formato: *Como – quiero – para*).
+- Criterios de Aceptación (CA).
+- Casos de Prueba (CP) asociados explícitamente a cada criterio de aceptación.
+
+Los criterios de aceptación se redactaron siguiendo una estructura verificable y orientada a comportamiento, alineada con el formato sugerido:
+
+> “Dada la situación X, cuando ocurre el evento Y, entonces debe suceder Z”.
+
+Cada Caso de Prueba:
+
+- Está vinculado a un criterio de aceptación específico.
+- Describe claramente la acción a ejecutar.
+- Define qué se debe verificar para considerar el criterio como cumplido.
+- Permite validar funcionalmente la Historia de Usuario.
+
+La estructura utilizada para los Casos de Prueba es la siguiente:
+
+- **ID del Caso de Prueba**
+- **Criterio de Aceptación asociado**
+- **Descripción del Caso de Prueba**
+
+---
+
+## Enlace al Backlog
+
+Para verificar la totalidad de las Historias de Usuario, sus criterios de aceptación y los Casos de Prueba asociados, puede redirigirse al backlog completo en el siguiente enlace:
+
+🔗 [Enlace al Backlog](https://github.com/users/Alejoso/projects/6)
+
 ### 4.2 Ejecución de Pruebas y Reporte de Errores
 
 ### 4.3 Conexión HUCP-Errores
