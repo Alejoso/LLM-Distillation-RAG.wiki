@@ -8,11 +8,11 @@
 
 **Misión**
 
-La misión de Provectus es "_bring the power of cloud, data, and AI to reimagine how businesses operate, compete, and deliver customer value_". En línea con este propósito, la compañía se dedica a transformar la manera en que las organizaciones aprovechan la tecnología para generar ventajas competitivas sostenibles, combinando su experiencia en infraestructura cloud, análisis de datos masivos e inteligencia artificial con un enfoque práctico orientado a resultados.
+La misión de Provectus es "_traer el poder de la nube, la data y la IA para reimaginar como lo negocios operan, compiten y entregan valor a los clientes_". En línea con este propósito, la compañía se dedica a transformar la manera en que las organizaciones aprovechan la tecnología para generar ventajas competitivas sostenibles, combinando su experiencia en infraestructura cloud, análisis de datos masivos e inteligencia artificial con un enfoque práctico orientado a resultados.
 
 **Visión**
 
-Provectus aspira a convertirse en "_the world's most accountable AI partner – one that doesn't just advise, but delivers measurable business outcomes_". Esta visión refleja su compromiso de trascender el rol tradicional de consultoría tecnológica para posicionarse como un aliado estratégico que garantiza la materialización de valor tangible a través de sus soluciones, respaldado por su estatus como AWS Premier Consulting Partner y su reconocimiento en la industria por proyectos innovadores como su solución de IA generativa para el sector asegurador.
+Provectus aspira a convertirse en "_el socio de IA más responsable del mundo - uno que no solo aconseje, pero tambien que entregue resultados de negocio cuantificables_". Esta visión refleja su compromiso de trascender el rol tradicional de consultoría tecnológica para posicionarse como un aliado estratégico que garantiza la materialización de valor tangible a través de sus soluciones, respaldado por su estatus como AWS Premier Consulting Partner y su reconocimiento en la industria por proyectos innovadores como su solución de IA generativa para el sector asegurador.
 
 ## 2. Análisis del Mercado
 
