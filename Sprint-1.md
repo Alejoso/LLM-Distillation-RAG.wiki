@@ -4,15 +4,23 @@
 
 ### 1.1 Descripción del Negocio
 
+En un entorno donde la inteligencia artificial se ha convertido en un diferenciador estratégico, las empresas que no la integren en sus procesos corren el riesgo de perder competitividad e incluso desaparecer. Sin embargo, implementar soluciones avanzadas como modelos de lenguaje o sistemas RAG (Retrieval Augmented Generation) implica altos costos computacionales, infraestructura especializada y conocimiento técnico avanzado. Distillited Consulting nace para cerrar esa brecha. Somos una empresa local de tecnología que desarrolla agentes de inteligencia artificial destilados, entrenados a partir de arquitecturas avanzadas con recuperación de conocimiento (RAG), pero optimizados para operar con menor costo y mayor eficiencia.
+Nuestros agentes permiten a las empresas:
+- Implementar IA sin grandes inversiones en infraestructura.
+- Reducir Costos operativos
+- Mejorará la precisión en la toma de decisiones
+- Automatizar procesos internos con modelos pensados en su caso específico
+Distillited Consulting convierte tecnología de frontera en soluciones accesibles, eficientes y listas para producción.
+
 ### 1.2 Misión y Visión
 
 **Misión**
 
-La misión de Provectus es "_traer el poder de la nube, la data y la IA para reimaginar como lo negocios operan, compiten y entregan valor a los clientes_". En línea con este propósito, la compañía se dedica a transformar la manera en que las organizaciones aprovechan la tecnología para generar ventajas competitivas sostenibles, combinando su experiencia en infraestructura cloud, análisis de datos masivos e inteligencia artificial con un enfoque práctico orientado a resultados.
+La misión de Distillited Consulting es "_traer el poder de la nube, la data y la IA para reimaginar cómo los negocios operan, compiten y entregan valor a los clientes_". En línea con este propósito, la compañía se dedica a transformar la manera en que las organizaciones aprovechan la tecnología para generar ventajas competitivas sostenibles, combinando su experiencia en infraestructura cloud, análisis de datos masivos e inteligencia artificial con un enfoque práctico orientado a resultados.
 
 **Visión**
 
-Provectus aspira a convertirse en "_el socio de IA más responsable del mundo - uno que no solo aconseje, pero tambien que entregue resultados de negocio cuantificables_". Esta visión refleja su compromiso de trascender el rol tradicional de consultoría tecnológica para posicionarse como un aliado estratégico que garantiza la materialización de valor tangible a través de sus soluciones, respaldado por su estatus como AWS Premier Consulting Partner y su reconocimiento en la industria por proyectos innovadores como su solución de IA generativa para el sector asegurador.
+Distillited Consulting aspira a convertirse en "_el socio de IA más responsable del mundo - uno que no solo aconseje, pero tambien que entregue resultados de negocio cuantificables_". Esta visión refleja su compromiso de trascender el rol tradicional de consultoría tecnológica para posicionarse como un aliado estratégico que garantiza la materialización de valor tangible a través de sus soluciones, respaldado por su estatus como AWS Premier Consulting Partner y su reconocimiento en la industria por proyectos innovadores como su solución de IA generativa para el sector asegurador.
 
 ## 2. Análisis del Mercado
 
@@ -22,7 +30,7 @@ Provectus aspira a convertirse en "_el socio de IA más responsable del mundo - 
 
 El mercado de la IA generativa, impulsado por los LLMs, se encuentra en una fase de expansión acelerada. Según el informe "_The Economic Potential of Generative AI_" (publicado por [McKinsey & Company](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier)), esta tecnología podría añadir entre 2.6 y 4.4 billones de dólares anuales a la economía global. Paralelamente, "_Hype Cycle for Artificial Intelligence_" (publicado en [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-08-05-gartner-hype-cycle-identifies-top-ai-innovations-in-2025)) sitúa a los LLMs en la fase de "meseta de productividad", indicando una maduración tecnológica y una creciente adopción empresarial. Esta adopción, sin embargo, enfrenta dos barreras críticas: el costo computacional y la necesidad de precisión en dominios específicos.
 
-**Dimensión Tecnologica e Innovación**
+**Dimensión Tecnológica e Innovación**
 
 En respuesta a estas barreras, la literatura técnica reciente evidencia dos corrientes de innovación claras:
 
@@ -63,7 +71,7 @@ Incluye grupos de investigación universitarios e instituciones académicas que 
 
 - Contar con un entorno experimental reproducible.
 - Aplicar métricas estadísticas comparativas.
-- Evaluar impacto de arquitecturas híbridas.
+- Evaluar el impacto de arquitecturas híbridas.
 - Generar evidencia empírica para publicaciones científicas.
 
 #### Segmento 3: Empresas que Implementan Sistemas Conversacionales Especializados
@@ -110,7 +118,7 @@ En esta sección se documentan los Casos de Prueba (CP) asociados a las Historia
 
 Inicialmente, según lo establecido en el entregable, las HU del Sprint 1 debían contar con criterios de aceptación y casos de prueba funcionales asociados en la herramienta de gestión de proyectos (Backlog). Sin embargo, se realizó la definición de Casos de Prueba no solo para las historias del Sprint 1, sino para la totalidad del backlog del proyecto.
 
-Para cada Historia de Usuario se estructuró la información de la siguiente manera:
+Para cada historia de usuario se estructuró la información de la siguiente manera:
 
 - Definición de la HU (formato: *Como – quiero – para*).
 - Criterios de Aceptación (CA).
