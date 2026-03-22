@@ -20,7 +20,7 @@ La misión de Distillited Consulting es "_traer el poder de la nube, la data y l
 
 **Visión**
 
-Distillited Consulting aspira a convertirse en "_el socio de IA más responsable del mundo - uno que no solo aconseje, pero tambien que entregue resultados de negocio cuantificables_". Esta visión refleja su compromiso de trascender el rol tradicional de consultoría tecnológica para posicionarse como un aliado estratégico que garantiza la materialización de valor tangible a través de sus soluciones, respaldado por su estatus como AWS Premier Consulting Partner y su reconocimiento en la industria por proyectos innovadores como su solución de IA generativa para el sector asegurador.
+Distillited Consulting aspira a convertirse en "_el socio de IA más responsable del mundo - uno que no solo aconseje, pero también que entregue resultados de negocio cuantificables_". Esta visión refleja su compromiso de trascender el rol tradicional de consultoría tecnológica para posicionarse como un aliado estratégico que garantiza la materialización de valor tangible a través de sus soluciones, respaldado por su estatus como AWS Premier Consulting Partner y su reconocimiento en la industria por proyectos innovadores como su solución de IA generativa para el sector asegurador.
 
 ## 2. Análisis del Mercado
 
@@ -92,6 +92,60 @@ Este segmento incluye empresas que utilizan LLMs para asistentes internos, siste
 
 ### 2.3 Clientes Objetivo
 
+**Protopersona 1**
+
+Campo | Contenido
+-- | --
+Nombre | Robert Thomson
+Imagen |  
+Edad | 30 años
+Profesión | Ingeniero de Machine Learning
+Ubicación | California, EE.UU.
+Nivel académico | Maestría en matemáticas
+Sector | IA aplicada
+Estilo de vida | Vive solo, practica ejercicio regularmente y disfruta compartir tiempo con amigos y familiares. Se mantiene actualizado en tendencias tecnológicas y sigue comunidades técnicas de Machine Learning. Le interesa aplicar rápidamente innovaciones que generen impacto real en productos.
+Necesidades | Reducir costos de inferencia en modelos desplegados en producción; mantener alta precisión sin incrementar latencia; implementar soluciones escalables y mantenibles; comparar rendimiento entre modelos con y sin RAG en entornos reales; minimizar consumo de recursos computacionales.
+Objetivos | Optimizar pipelines de Machine Learning en producción; mejorar la eficiencia costo-beneficio de modelos LLM; integrar soluciones basadas en destilación sin sacrificar desempeño; reducir tiempos de respuesta en aplicaciones empresariales.
+Comportamientos | Evalúa métricas como latencia, throughput y costo por token; realiza pruebas A/B antes de implementar cambios; prioriza soluciones reproducibles y fáciles de mantener; analiza benchmarks técnicos antes de adoptar nuevas arquitecturas; trabaja en colaboración con equipos de producto y DevOps.
+Frustraciones | Modelos con excelente precisión pero inviables en costos de producción; presión del equipo de negocio para reducir gastos en infraestructura; limitaciones de hardware que afectan el rendimiento esperado; dificultad para justificar decisiones técnicas ante stakeholders no técnicos.
+Factores de decisión | Relación costo-beneficio del modelo; facilidad de integración con pipelines existentes; escalabilidad en entornos reales; evidencia cuantitativa clara (benchmarks, métricas comparativas).
+
+**Protopersona 2**
+
+Campo | Contenido
+-- | --
+Nombre | Samir Al-Hassan
+Imagen |  
+Edad | 40 años
+Profesión | Investigador en Inteligencia Artificial Aplicada
+Ubicación | California, EE.UU.
+Nivel académico | Doctorado en Machine Learning
+Sector | Investigación tecnológica
+Estilo de vida | Vive solo y dedica gran parte de su tiempo a la investigación. Disfruta la lectura académica, el análisis teórico y la experimentación práctica. Valora espacios tranquilos que le permitan concentrarse y desarrollar nuevas ideas.
+Necesidades | Acceso a datasets confiables para evaluación comparativa; métricas robustas para validar desempeño (precisión, latencia, costo computacional); reproducibilidad experimental en distintos entornos; evidencia empírica que permita comparar RAG vs modelos destilados.
+Objetivos | Evaluar rigurosamente los trade-offs entre precisión y eficiencia computacional; generar resultados publicables en conferencias de IA aplicada; contribuir al estado del arte en optimización de modelos de lenguaje; proponer metodologías experimentales replicables.
+Comportamientos | Diseña experimentos controlados con variables bien definidas; analiza métricas como ROUGE, BLEU, latencia y consumo energético; revisa constantemente literatura científica y benchmarks recientes; documenta procedimientos para garantizar replicabilidad; realiza pruebas piloto antes de validar conclusiones finales.
+Frustraciones | Resultados experimentales que no son reproducibles; falta de rigurosidad metodológica en estudios comparativos; limitaciones computacionales para experimentos a gran escala; publicaciones con poca transparencia experimental.
+Motivaciones | Generar conocimiento con impacto académico; publicar en conferencias reconocidas; contribuir al avance metodológico del área; construir reputación como referente en optimización de modelos.
+
+Protopersona 3
+
+Campo | Contenido
+-- | --
+Nombre | Lucas Monsalve
+Imagen |  
+Edad | 21 años
+Profesión | Estudiante de Ingeniería de Sistemas
+Universidad | Universidad EAFIT
+Semestre | 7° semestre
+Intereses | Machine Learning, matemáticas, videojuegos
+Estilo de vida | Estudiante altamente curioso y autodidacta. Dedica gran parte de su tiempo libre a aprender sobre inteligencia artificial, ver conferencias técnicas y experimentar con APIs de modelos de lenguaje. Disfruta los videojuegos estratégicos y competitivos, lo que fortalece su pensamiento lógico y analítico. Se considera en “modo esponja”, absorbiendo todo el conocimiento posible sobre IA y sus aplicaciones.
+Necesidades | Recursos claros para entender conceptos avanzados de LLM y RAG; ejemplos prácticos y proyectos guiados; acceso a documentación estructurada y bien explicada; comparaciones claras entre enfoques (fine-tuning, RAG, destilación); orientación sobre buenas prácticas en evaluación de modelos.
+Objetivos | Convertirse en especialista en Machine Learning e IA aplicada; participar en proyectos de investigación o semilleros; construir un portafolio sólido con proyectos propios; entender profundamente los fundamentos matemáticos detrás de los modelos.
+Comportamientos | Implementa proyectos personales usando APIs de modelos existentes; toma cursos adicionales para reforzar bases matemáticas y estadísticas; experimenta con notebooks y pruebas comparativas; participa en comunidades técnicas y hackatones; investiga constantemente nuevas tendencias en IA.
+Frustraciones | Documentación técnica demasiado abstracta o poco pedagógica; falta de claridad sobre cuándo usar RAG vs fine-tuning; sensación de sobrecarga ante la cantidad de información disponible; dificultad para acceder a recursos computacionales avanzados.
+Factores de motivación | Aprender con ejemplos prácticos y comparativos; construir proyectos que pueda mostrar en su portafolio; participar en comunidades y hackatones; sentir progreso tangible en su dominio técnico.
+
 ## 3. Producto o Servicio
 
 ### 3.1 Descripción del Producto / Servicio
@@ -106,7 +160,7 @@ Entre los beneficios clave se destacan:
 
 - **Toma de decisiones basada en evidencia:** comparación directa entre enfoques bajo condiciones experimentales controladas.
 - **Optimización del balance costo-desempeño:** análisis del impacto del uso de RAG en métricas como calidad de respuesta, latencia y tasas de alucinación.
-- **Internalización del conocimiento externo:** evaluación de la posibilidad de transferir capacidades del sistema RAG al modelo estudiante, reduciendo dependencia de recuperación en tiempo de inferencia.
+- **Internalización del conocimiento externo:** evaluación de la posibilidad de transferir capacidades del sistema RAG al modelo estudiante, reduciendo la dependencia de recuperación en tiempo de inferencia.
 
 De esta manera, el sistema no solo implementa un experimento comparativo, sino que proporciona una herramienta estratégica para organizaciones que buscan optimizar arquitecturas basadas en LLMs, minimizando riesgos técnicos y maximizando eficiencia operativa.
 
